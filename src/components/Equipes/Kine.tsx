@@ -58,7 +58,7 @@ export default function Kine() {
             specialty: "KINÉSITHÉRAPEUTE",
             availability: "Disponible mardi, mercredi, vendredi après-midi",
             imageSrc: "/images/photos-kines/vanina-ullens.jpeg",
-            progenda: "https://rosa.be/fr/hp/vanina-ullens/",
+            progenda: "https://progenda.be/calendars/ullens-vanina-kinesitherapeute-ohain?locale=fr",
             sections: [
                 {
                     title: "Domaines d'intervention",

@@ -43,7 +43,7 @@ export default function Rdv() {
         {
             name: "Vanina Ullens",
             imageSrc: "/images/photos-kines/vanina-ullens.jpeg",
-            progenda: "https://rosa.be/fr/hp/vanina-ullens/",
+            progenda: "https://progenda.be/calendars/ullens-vanina-kinesitherapeute-ohain?locale=fr",
         },
         {
             name: "Sylvie Machiels",
