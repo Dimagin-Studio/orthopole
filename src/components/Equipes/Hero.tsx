@@ -1,6 +1,6 @@
 export default function Hero() {
     return (
-        <section className="relative w-full h-[140px] md:h-[260px] flex items-center justify-center">
+        <section className="relative w-full h-[220px] md:h-[420px] flex items-center justify-center">
             {/* Image de fond avec overlay */}
             <div
                 className="absolute inset-0 bg-cover bg-center bg-no-repeat"

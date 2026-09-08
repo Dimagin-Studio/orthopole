@@ -7,6 +7,7 @@ import Home from "./pages/Home"
 import Specialites from "./pages/Specialites"
 import Equipes from "./pages/Equipes"
 import Infos from "./pages/Infos"
+import RendezVous from "./pages/RendezVous"
 import MentionsLegales from "./pages/MentionsLegales"
 import Politique from "./pages/Politique"
 import NotFound from "./pages/NotFound"
@@ -22,6 +23,7 @@ export function App() {
           <Route path="/specialites" element={<Specialites />} />
           <Route path="/equipes" element={<Equipes />} />
           <Route path="/infos" element={<Infos />} />
+          <Route path="/rendez-vous" element={<RendezVous />} />
           <Route path="/mentions-legales" element={<MentionsLegales />} />
           <Route path="/politique-confidentialite" element={<Politique />} />
           <Route path="*" element={<NotFound />} />

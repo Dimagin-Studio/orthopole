@@ -1,6 +1,7 @@
 import Header from "../components/Equipes/Header"
 import Intro from "../components/Equipes/Intro"
 import Chirurgie from "../components/Equipes/Chirurgie"
+import Radiologues from "../components/Equipes/Radiologues"
 import Kine from "../components/Equipes/Kine"
 import Rdv from "../components/Rdv/Rdv"
 import Faq from "../components/Faq/Faq"
@@ -22,6 +23,8 @@ export default function Equipes() {
             <FadeInSection><Intro /></FadeInSection>
 
             <FadeInSection><Chirurgie /></FadeInSection>
+
+            <FadeInSection><Radiologues /></FadeInSection>
 
             <FadeInSection><Kine /></FadeInSection>
 

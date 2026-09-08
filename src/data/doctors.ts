@@ -2,7 +2,7 @@ export type Doctor = {
   id?: string;
   name: string;
   specialty: string;
-  availability: string;
+  availability?: string;
   imageSrc: string;
   /** object-position du recadrage photo dans les fiches compactes (défaut : "center 25%") */
   imagePosition?: string;
@@ -18,7 +18,6 @@ export const doctors: Doctor[] = [
     id: "dr-valery-fabre",
     name: "Dr. Valery Fabre",
     specialty: "CHIRURGIE DE LA HANCHE ET DU GENOU",
-    availability: "Disponible dès 13h",
     imageSrc: "/images/photos-chirurgien/valery-fabre.jpeg",
     sections: [
       {
@@ -40,7 +39,6 @@ export const doctors: Doctor[] = [
     id: "dr-louis-gossing",
     name: "Dr. Louis Gossing",
     specialty: "CHIRURGIE DE L'ÉPAULE",
-    availability: "Disponible dès 13h",
     imageSrc: "/images/photos-chirurgien/louis-gossing.jpg",
     sections: [
       {
@@ -62,7 +60,6 @@ export const doctors: Doctor[] = [
     id: "dr-denis-williame",
     name: "Dr. Denis Williame",
     specialty: "CHIRURGIE DE LA MAIN, DU POIGNET ET DU COUDE",
-    availability: "Disponible dès 13h",
     imageSrc: "/images/photos-chirurgien/denis-willame.jpg",
     sections: [
       {
@@ -88,7 +85,6 @@ export const doctors: Doctor[] = [
     id: "dr-eric-manche",
     name: "Dr. Eric Manche",
     specialty: "CHIRURGIE DE LA HANCHE, DU GENOU ET DE LA COLONNE",
-    availability: "Disponible dès 13h",
     imageSrc: "/images/photos-chirurgien/eric-manche.jpeg",
     imagePosition: "center 40%",
     sections: [

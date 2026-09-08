@@ -1,4 +1,5 @@
 import Header from '../components/Home/Header'
+import PhoneBanner from '../components/Home/PhoneBanner'
 import Avantages from '../components/Home/Avantages'
 import Services from '../components/Home/Services'
 import Reeduc from '../components/Home/Reeduc'
@@ -20,6 +21,8 @@ export default function Home() {
                 path="/"
             />
             <Header />
+            <PhoneBanner />
+
             <main>
                 <FadeInSection><Avantages /></FadeInSection>
 

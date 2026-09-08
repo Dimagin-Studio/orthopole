@@ -29,11 +29,19 @@ export default function Header() {
                 </div>
 
                 <div className="flex flex-col md:flex-row items-center gap-[24px] md:gap-[32px] font-medium leading-[23.48px]">
-                    <Link to="/infos#prise-de-rdv" className="w-full md:w-fit">
+                    <Link to="/rendez-vous" className="w-full md:w-fit">
                         <MotionButton as="div" className="bg-[#2C4A6E] hover:bg-[#1e344f] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] text-center">
                             Prendre rendez-vous
                         </MotionButton>
                     </Link>
+                    <a href="tel:+3225233033" className="w-full md:w-fit">
+                        <MotionButton as="div" className="flex items-center justify-center gap-[8px] border border-[#FBF8F3]/70 bg-[#FBF8F3]/10 hover:bg-[#FBF8F3]/25 backdrop-blur-sm px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] text-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">
+                                <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                            </svg>
+                            <span className="whitespace-nowrap">02/523.30.33</span>
+                        </MotionButton>
+                    </a>
                     <Link to="/specialites" className="w-full md:w-fit">
                         <MotionButton as="div" className="text-[#0C1A2E] bg-[#C9BBA8] hover:bg-[#ac9c86] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] text-center">
                             Découvrir nos spécialités

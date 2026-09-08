@@ -22,27 +22,14 @@ const fields = [
         backgroundImage: "url('/images/chirurgie.png')",
         title: "Chirurgie orthopédique",
         teamLink: "/equipes#chirurgie-orthopedique",
-        content: (
-            <>
-                <p>Notre service couvre l'ensemble des pathologies de l'appareil locomoteur.</p>
-                <ul className="list-disc list-inside">
-                    <li>Chirurgie de l'épaule</li>
-                    <li>Chirurgie de la main, du poignet et du coude</li>
-                    <li>Microchirurgie et chirurgie des nerfs périphériques</li>
-                    <li>Chirurgie de la hanche (prothèse totale de hanche)</li>
-                    <li>Chirurgie prothétique du genou (prothèse totale et partielle de genou avec assistance robotique)</li>
-                    <li>Chirurgie arthroscopique du genou (traitement des lésions de cartilage et des lésions ménisco-ligamentaires)</li>
-                    <li>Chirurgie de la cheville et du pied</li>
-                    <li>Chirurgie du rachis</li>
-                </ul>
-                <p>Chaque patient bénéficie d'un accompagnement global, dès l'évaluation pré-obligatoire jusqu'au suivi post-opératoire.</p>
-            </>
-        ),
+        // Texte remplacé par les catégories cliquables (BodyParts), affichées dans le panneau
+        content: null,
     },
     {
         id: "imagerie-radiologie",
         backgroundImage: "url('/images/imagerie.png')",
         title: "Imagerie",
+        teamLink: "/equipes#nos-radiologues",
         content: (
             <>
                 <p>Notre service de radiologie permet la réalisation d'examens rapides, directement sur place.</p>
@@ -129,27 +116,34 @@ export default function Fields() {
                                 {field.title}
                             </h2>
 
-                            {/* Mobile : tronqué */}
-                            <div className={`md:hidden flex flex-col gap-[24px] overflow-hidden transition-all duration-300 ${expanded[index] ? "" : "max-h-[180px]"}`}>
-                                {field.content}
-                            </div>
+                            {/* Catégories cliquables — ouvrent la ou les fiches des spécialistes */}
+                            {field.id === "chirurgie-orthopedique" && <BodyParts />}
 
-                            {/* Bouton Lire plus — mobile uniquement */}
-                            <button
-                                onClick={() => toggle(index)}
-                                className="md:hidden text-left text-sm text-[#2C4A6E] underline w-fit"
-                            >
-                                {expanded[index] ? "Lire moins..." : "Lire plus..."}
-                            </button>
+                            {field.content && (
+                                <>
+                                    {/* Mobile : tronqué */}
+                                    <div className={`md:hidden flex flex-col gap-[24px] overflow-hidden transition-all duration-300 ${expanded[index] ? "" : "max-h-[180px]"}`}>
+                                        {field.content}
+                                    </div>
 
-                            {/* Desktop : contenu complet */}
-                            <div className="hidden md:flex flex-col gap-[24px]">
-                                {field.content}
-                            </div>
+                                    {/* Bouton Lire plus — mobile uniquement */}
+                                    <button
+                                        onClick={() => toggle(index)}
+                                        className="md:hidden text-left text-sm text-[#2C4A6E] underline w-fit"
+                                    >
+                                        {expanded[index] ? "Lire moins..." : "Lire plus..."}
+                                    </button>
+
+                                    {/* Desktop : contenu complet */}
+                                    <div className="hidden md:flex flex-col gap-[24px]">
+                                        {field.content}
+                                    </div>
+                                </>
+                            )}
 
                             {/* Boutons RDV / Équipe */}
                             <div className="flex flex-col md:flex-row items-center gap-[24px] md:gap-[32px] font-[Raleway] font-medium leading-[23.48px]">
-                                <Link to="/infos#prise-de-rdv" className="w-full md:w-fit">
+                                <Link to="/rendez-vous" className="w-full md:w-fit">
                                     <MotionButton className="bg-[#0C1A2E] hover:bg-[#172D47] text-[#FBF8F3]  dark:bg-[#C9BBA8] dark:hover:bg-[#ac9c86] dark:text-[#0C1A2E] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] text-center">
                                         PRENDRE RDV
                                     </MotionButton>
@@ -164,11 +158,6 @@ export default function Fields() {
                             </div>
                         </div>
                     </motion.div>
-                    {field.id === "chirurgie-orthopedique" && (
-                        <motion.div variants={itemVariants}>
-                            <BodyParts />
-                        </motion.div>
-                    )}
                     </Fragment>
                 ))}
             </motion.div>

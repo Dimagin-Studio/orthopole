@@ -33,7 +33,7 @@ export default function Rdv() {
         {
             name: "Alexis De Wael",
             imageSrc: "/images/photos-kines/alexis-de-wael.jpeg",
-            progenda: "",
+            progenda: "https://progenda.be/calendars/de-wael-alexis-kinesitherapeute-waterloo",
         },
         {
             name: "François Dessart",
@@ -43,7 +43,7 @@ export default function Rdv() {
         {
             name: "Vanina Ullens",
             imageSrc: "/images/photos-kines/vanina-ullens.jpeg",
-            progenda: "",
+            progenda: "https://rosa.be/fr/hp/vanina-ullens/",
         },
         {
             name: "Sylvie Machiels",
@@ -92,7 +92,7 @@ export default function Rdv() {
 
                     {/* Bouton */}
                     <MotionButton as="div" className="font-medium text-[#FBF8F3] text-center bg-[#0C1A2E] hover:bg-[#172D47] leading-[23px] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] w-full md:w-fit">
-                        <Link to="/infos#prise-de-rdv">
+                        <Link to="/rendez-vous">
                             PRENDRE RDV
                         </Link>
                     </MotionButton>
@@ -171,7 +171,7 @@ export default function Rdv() {
                                         PRENDRE RDV
                                     </MotionButton>
                                 ) : (
-                                    <Link to="/infos#prise-de-rdv" className="w-full md:w-fit">
+                                    <Link to="/rendez-vous" className="w-full md:w-fit">
                                         <MotionButton
                                             as="div"
                                             className="flex gap-[8px] items-center justify-center font-[Outfit] font-medium text-[#FBF8F3] text-center text-sm bg-[#0C1A2E] hover:bg-[#172D47] leading-[23px] px-[16px] py-[8px] md:py-[10px] w-full md:w-fit"

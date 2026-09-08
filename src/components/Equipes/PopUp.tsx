@@ -28,18 +28,20 @@ function SectionsList({ sections }: { sections: Doctor["sections"] }) {
     );
 }
 
-function AvailabilityInfo({ specialty, availability }: { specialty: string; availability: string }) {
+function AvailabilityInfo({ specialty, availability }: { specialty: string; availability?: string }) {
     return (
         <div className="flex flex-col gap-[12px]">
             <p className="font-[Outfit] text-[16px] text-[#2C4A6EBF]">
                 {specialty}
             </p>
-            <div className="px-[8px] py-[4px] w-fit md:max-w-[409px] flex items-center gap-[8px] bg-[#EEEEEE] font-[Outfit] text-sm leading-[1.4]">
-                <div className="h-[5px] w-[5px] md:h-[7px] md:w-[8px] bg-[#4CDE78] rounded-full flex items-center justify-center text-[#4CDE78] text-xs">
-                    •
+            {availability && (
+                <div className="px-[8px] py-[4px] w-fit md:max-w-[409px] flex items-center gap-[8px] bg-[#EEEEEE] font-[Outfit] text-sm leading-[1.4]">
+                    <div className="h-[5px] w-[5px] md:h-[7px] md:w-[8px] bg-[#4CDE78] rounded-full flex items-center justify-center text-[#4CDE78] text-xs">
+                        •
+                    </div>
+                    <p>{availability}</p>
                 </div>
-                <p>{availability}</p>
-            </div>
+            )}
             <a
                 href="tel:+3225233033"
                 className="font-[Outfit] text-sm text-[#2C4A6EBF] hover:text-[#2C4A6E] w-fit"
@@ -64,7 +66,7 @@ function RdvButton({ progenda }: { progenda?: string }) {
     ) : (
         <MotionButton
             as="a"
-            href="/infos#prise-de-rdv"
+            href="/rendez-vous"
             className="bg-[#0C1A2E] hover:bg-[#172D47] text-[#FBF8F3] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] w-full md:w-fit text-center block"
         >
             PRENDRE RDV
