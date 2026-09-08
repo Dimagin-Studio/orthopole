@@ -39,7 +39,7 @@ export default function Footer() {
                 <div className="flex flex-col gap-[16px] md:gap-[24px] md:text-left text-center">
                     <h5 className="font-[Geist] font-medium leading-[24px] text-[16px] md:text-[18px]">/ Informations de contact</h5>
                     <ul className="list-none flex flex-col gap-[8px] md:gap-[16px] font-[Outfit] text-[14px] md:text-[16px] leading-[1.4]">
-                        <li><a href="mailto:richelle@orthopole.be" className="hover:text-[#b8cae2]">richelle@orthopole.be</a></li>
+                        <li><a href="mailto:richelle33@orthopole.be" className="hover:text-[#b8cae2]">richelle33@orthopole.be</a></li>
                         <li>Lun-Ven, 9:00-17:00</li>
                         <li>Drève Richelle 33, 1410 Waterloo</li>
                     </ul>

@@ -31,7 +31,7 @@ export default function MentionsLegales() {
                                 <li>Orthopole</li>
                                 <li>Drève Richelle 33, 1410 Waterloo, Belgique</li>
                                 <li>Téléphone&nbsp;: 02/523.30.33</li>
-                                <li>Email&nbsp;: richelle@orthopole.be</li>
+                                <li>Email&nbsp;: richelle33@orthopole.be</li>
                             </ul>
                             <p className="text-sm italic opacity-80">Le numéro d'entreprise (BCE) et le numéro de TVA seront ajoutés dès leur communication.</p>
                         </article>
@@ -53,7 +53,7 @@ export default function MentionsLegales() {
 
                         <article className="flex flex-col gap-[12px]">
                             <h2 className="font-[Raleway] text-2xl md:text-3xl tracking-tight">4. Hébergement</h2>
-                            <p>Le site est hébergé par un prestataire technique tiers. Les coordonnées complètes de l'hébergeur peuvent être obtenues sur simple demande à l'adresse <strong>richelle@orthopole.be</strong>.</p>
+                            <p>Le site est hébergé par un prestataire technique tiers. Les coordonnées complètes de l'hébergeur peuvent être obtenues sur simple demande à l'adresse <strong>richelle33@orthopole.be</strong>.</p>
                         </article>
 
                         <article className="flex flex-col gap-[12px]">
@@ -86,7 +86,7 @@ export default function MentionsLegales() {
 
                         <article className="flex flex-col gap-[12px]">
                             <h2 className="font-[Raleway] text-2xl md:text-3xl tracking-tight">10. Contact</h2>
-                            <p>Pour toute question relative aux présentes mentions légales, vous pouvez nous contacter à l'adresse <strong>richelle@orthopole.be</strong> ou par téléphone au <strong>02/523.30.33</strong>.</p>
+                            <p>Pour toute question relative aux présentes mentions légales, vous pouvez nous contacter à l'adresse <strong>richelle33@orthopole.be</strong> ou par téléphone au <strong>02/523.30.33</strong>.</p>
                         </article>
 
                     </section>

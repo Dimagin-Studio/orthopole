@@ -45,7 +45,7 @@ export default function Contact() {
             message,
         ].join("\n");
 
-        window.location.href = `mailto:richelle@orthopole.be?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = `mailto:richelle33@orthopole.be?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     };
 
     return (

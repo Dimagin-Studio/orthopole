@@ -17,7 +17,7 @@ export function Hamburger({
     const logoUrl = isHome || isDark
         ? "/images/orthopole_simple_blanc.png"
         : isInfos
-            ? "/images/photos-site-web/Orthopole_Black.png"
+            ? "/images/photos-site-web/Orthopole_Black5x.png"
             : "/images/orthopole_simple_bleu.png";
     const bgDark = isHome ? "bg-none" : "dark:bg-[#0C1A2E]";
 
@@ -57,7 +57,7 @@ export function Hamburger({
                     <img
                         src={logoUrl}
                         alt="Logo Orthopole"
-                        className="w-[160px] lg:w-[185px] h-auto"
+                        className="w-[190px] lg:w-[220px] h-auto"
                     />
                 </Link>
                 {/* Bouton hamburger (visible uniquement sur mobile) */}

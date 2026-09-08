@@ -36,7 +36,7 @@ export default function Politique() {
                                 <li>Orthopole</li>
                                 <li>Drève Richelle 33, 1410 Waterloo, Belgique</li>
                                 <li>Téléphone&nbsp;: 02/523.30.33</li>
-                                <li>Email&nbsp;: richelle@orthopole.be</li>
+                                <li>Email&nbsp;: richelle33@orthopole.be</li>
                             </ul>
                         </article>
 
@@ -105,7 +105,7 @@ export default function Politique() {
                                 <li>Droit d'<strong>opposition</strong> au traitement.</li>
                                 <li>Droit de <strong>retirer votre consentement</strong> à tout moment.</li>
                             </ul>
-                            <p>Pour exercer ces droits, vous pouvez nous écrire à&nbsp;<strong>richelle@orthopole.be</strong> ou par courrier postal à l'adresse du cabinet. Une preuve d'identité pourra vous être demandée afin de garantir la sécurité de votre demande.</p>
+                            <p>Pour exercer ces droits, vous pouvez nous écrire à&nbsp;<strong>richelle33@orthopole.be</strong> ou par courrier postal à l'adresse du cabinet. Une preuve d'identité pourra vous être demandée afin de garantir la sécurité de votre demande.</p>
                         </article>
 
                         <article className="flex flex-col gap-[12px]">
