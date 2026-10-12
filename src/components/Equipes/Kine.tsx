@@ -102,32 +102,33 @@ export default function Kine() {
                 },
             ],
         },
-        {
-            name: "Anne-Sophie Brysse",
-            specialty: "KINÉSITHÉRAPEUTE",
-            availability: "Disponible lundi, mardi, jeudi, vendredi",
-            imageSrc: "/images/photos-kines/strength-care.png",
-            progenda: "https://progenda.be/calendars/brysse-anne-sophie-kinesitherapeute-ottignies",
-            sections: [
-                {
-                    title: "Domaines d'intervention",
-                    items: [
-                        "Pathologies sportives (sports de combat et sports de force)",
-                        "Rééducation post-opératoire (genou, épaule)",
-                        "Pathologies de surcharge (membre inférieur, lombaire, épaule)",
-                        "Rééducation fonctionnelle",
-                    ],
-                },
-                {
-                    title: "Formations",
-                    items: [
-                        "Kinésithérapie générale – Parnasse ISEI",
-                        "Kinésithérapie du sport – UCL / ULiège",
-                        "Thérapie manuelle orthopédique – UCL",
-                    ],
-                },
-            ],
-        },
+        // Masquée temporairement — décommenter pour réactiver
+        // {
+        //     name: "Anne-Sophie Brysse",
+        //     specialty: "KINÉSITHÉRAPEUTE",
+        //     availability: "Disponible lundi, mardi, jeudi, vendredi",
+        //     imageSrc: "/images/photos-kines/strength-care.png",
+        //     progenda: "https://progenda.be/calendars/brysse-anne-sophie-kinesitherapeute-ottignies",
+        //     sections: [
+        //         {
+        //             title: "Domaines d'intervention",
+        //             items: [
+        //                 "Pathologies sportives (sports de combat et sports de force)",
+        //                 "Rééducation post-opératoire (genou, épaule)",
+        //                 "Pathologies de surcharge (membre inférieur, lombaire, épaule)",
+        //                 "Rééducation fonctionnelle",
+        //             ],
+        //         },
+        //         {
+        //             title: "Formations",
+        //             items: [
+        //                 "Kinésithérapie générale – Parnasse ISEI",
+        //                 "Kinésithérapie du sport – UCL / ULiège",
+        //                 "Thérapie manuelle orthopédique – UCL",
+        //             ],
+        //         },
+        //     ],
+        // },
     ];
 
     return (
