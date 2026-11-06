@@ -32,17 +32,17 @@ export default function Rdv() {
     const kines = [
         {
             name: "Alexis De Wael",
-            imageSrc: "/images/photos-kines/alexis-de-wael.jpeg",
+            imageSrc: "/images/photos-equipe/alexis-de-wael.jpg",
             progenda: "https://progenda.be/calendars/de-wael-alexis-kinesitherapeute-waterloo",
         },
         {
             name: "François Dessart",
-            imageSrc: "/images/photos-kines/françois-dessart.JPG",
+            imageSrc: "/images/photos-equipe/francois-dessart.jpg",
             progenda: "https://progenda.be/calendars/dessart-francois-kinesitherapeute-ruisbroek",
         },
         {
             name: "Vanina Ullens",
-            imageSrc: "/images/photos-kines/vanina-ullens.jpeg",
+            imageSrc: "/images/photos-equipe/vanina-ullens.jpg",
             progenda: "https://progenda.be/calendars/ullens-vanina-kinesitherapeute-ohain?locale=fr",
         },
         {
@@ -156,7 +156,7 @@ export default function Rdv() {
                                 className="flex flex-col md:flex-row gap-[12px] justify-between items-start md:items-center">
                                 {/* Image + nom */}
                                 <div className="flex gap-[12px] items-center">
-                                    <img src={kine.imageSrc} alt={kine.name} className="object-cover object-center w-[52px] h-[52px]" />
+                                    <img src={kine.imageSrc} alt={kine.name} className="object-cover object-top w-[52px] h-[52px]" />
                                     <h5>{kine.name}</h5>
                                 </div>
 

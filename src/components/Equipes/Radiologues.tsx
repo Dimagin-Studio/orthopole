@@ -6,7 +6,8 @@ export default function Radiologues() {
             id: "dr-pierre-chevalier",
             name: "Dr. Pierre Chevalier",
             specialty: "RADIOLOGIE",
-            imageSrc: "/images/photos-radiologues/pierre-chevalier.jpg",
+            imageSrc: "/images/photos-equipe/pierre-chevalier.jpg",
+            imagePosition: "center top",
             sections: [
                 {
                     title: "Domaines d'intervention",
@@ -24,7 +25,8 @@ export default function Radiologues() {
             id: "dr-philippe-de-batselier",
             name: "Dr. Philippe De Batselier",
             specialty: "RADIOLOGIE",
-            imageSrc: "/images/photos-radiologues/philippe-de-batselier.jpg",
+            imageSrc: "/images/photos-equipe/philippe-de-batselier.jpg",
+            imagePosition: "center top",
             sections: [
                 {
                     title: "Domaines d'intervention",

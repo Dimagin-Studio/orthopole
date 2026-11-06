@@ -1,6 +1,7 @@
 import Header from "../components/Equipes/Header"
 import Intro from "../components/Equipes/Intro"
 import Chirurgie from "../components/Equipes/Chirurgie"
+import Medecins from "../components/Equipes/Medecins"
 import Radiologues from "../components/Equipes/Radiologues"
 import Kine from "../components/Equipes/Kine"
 import Rdv from "../components/Rdv/Rdv"
@@ -15,7 +16,7 @@ export default function Equipes() {
         <PageTransition>
             <Seo
                 title="Notre équipe — Orthopole Waterloo"
-                description="Rencontrez l'équipe d'Orthopole : chirurgiens orthopédistes et kinésithérapeutes spécialisés en chirurgie du membre supérieur, du membre inférieur, du rachis et en rééducation."
+                description="Rencontrez l'équipe d'Orthopole : chirurgiens orthopédistes, médecins, radiologues et kinésithérapeutes spécialisés en chirurgie du membre supérieur, du membre inférieur, du rachis, en médecine du sport et en rééducation."
                 path="/equipes"
             />
             <Header />
@@ -23,6 +24,8 @@ export default function Equipes() {
             <FadeInSection><Intro /></FadeInSection>
 
             <FadeInSection><Chirurgie /></FadeInSection>
+
+            <FadeInSection><Medecins /></FadeInSection>
 
             <FadeInSection><Radiologues /></FadeInSection>
 

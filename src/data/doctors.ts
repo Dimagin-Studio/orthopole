@@ -4,7 +4,7 @@ export type Doctor = {
   specialty: string;
   availability?: string;
   imageSrc: string;
-  /** object-position du recadrage photo dans les fiches compactes (défaut : "center 25%") */
+  /** object-position des photos, calé pour garder la tête entière (défaut : "center 10%") */
   imagePosition?: string;
   progenda?: string;
   sections: {
@@ -18,7 +18,8 @@ export const doctors: Doctor[] = [
     id: "dr-valery-fabre",
     name: "Dr. Valery Fabre",
     specialty: "CHIRURGIE DE LA HANCHE ET DU GENOU",
-    imageSrc: "/images/photos-chirurgien/valery-fabre.jpeg",
+    imageSrc: "/images/photos-equipe/valery-fabre.jpg",
+    imagePosition: "59% 0%",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -39,7 +40,7 @@ export const doctors: Doctor[] = [
     id: "dr-louis-gossing",
     name: "Dr. Louis Gossing",
     specialty: "CHIRURGIE DE L'ÉPAULE",
-    imageSrc: "/images/photos-chirurgien/louis-gossing.jpg",
+    imageSrc: "/images/photos-equipe/louis-gossing.jpg",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -60,7 +61,8 @@ export const doctors: Doctor[] = [
     id: "dr-denis-williame",
     name: "Dr. Denis Williame",
     specialty: "CHIRURGIE DE LA MAIN, DU POIGNET ET DU COUDE",
-    imageSrc: "/images/photos-chirurgien/denis-willame.jpg",
+    imageSrc: "/images/photos-equipe/denis-williame.jpg",
+    imagePosition: "55% 10%",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -85,8 +87,7 @@ export const doctors: Doctor[] = [
     id: "dr-eric-manche",
     name: "Dr. Eric Manche",
     specialty: "CHIRURGIE DE LA HANCHE, DU GENOU ET DE LA COLONNE",
-    imageSrc: "/images/photos-chirurgien/eric-manche.jpeg",
-    imagePosition: "center 40%",
+    imageSrc: "/images/photos-equipe/eric-manche.jpg",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -104,6 +105,7 @@ export const doctors: Doctor[] = [
     specialty: "CHIRURGIE DU PIED ET DE LA CHEVILLE",
     availability: "Sur rendez-vous",
     imageSrc: "/images/photos-practicien/thibaut.jpeg",
+    imagePosition: "42% 3%",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -132,7 +134,7 @@ export const doctors: Doctor[] = [
     name: "Dr. Juan Toussaint",
     specialty: "CHIRURGIE DE LA COLONNE",
     availability: "Sur rendez-vous",
-    imageSrc: "/images/photos-practicien/DR-TOUSSAINT-whitebg.jpg",
+    imageSrc: "/images/photos-equipe/juan-toussaint.jpg",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -158,8 +160,7 @@ export const doctors: Doctor[] = [
     name: "Dr. Bernard Geulette",
     specialty: "CHIRURGIE DU GENOU ET DE LA HANCHE",
     availability: "Sur rendez-vous",
-    imageSrc: "/images/photos-practicien/docteur-geulette.JPG",
-    imagePosition: "center 45%",
+    imageSrc: "/images/photos-equipe/bernard-geulette.jpg",
     sections: [
       {
         title: "Domaines d'intervention",
@@ -167,6 +168,26 @@ export const doctors: Doctor[] = [
           "Chirurgie du genou",
           "Chirurgie de la hanche",
           "Orthopédie générale (à l'exclusion du rachis et des membres supérieurs : épaules, mains)",
+        ],
+      },
+    ],
+  },
+];
+
+export const medecins: Doctor[] = [
+  {
+    id: "dr-bruno-schoonejans",
+    name: "Dr. Bruno Schoonejans",
+    specialty: "MÉDECINE PHYSIQUE ET RÉADAPTATION – MÉDECINE DU SPORT",
+    imageSrc: "/images/photos-equipe/bruno-schoonejans.jpg",
+    sections: [
+      {
+        title: "Domaines d'intervention",
+        items: [
+          "Consultations des pathologies de l'appareil arthro-locomoteur",
+          "Pathologies rachidiennes",
+          "Traumatologie du sport",
+          "Semelles & appareil orthopédique",
         ],
       },
     ],

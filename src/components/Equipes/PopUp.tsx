@@ -139,6 +139,7 @@ export default function PopUp({ isOpen, onClose, doctors }: PopUpProps) {
                                                 src={single.imageSrc}
                                                 alt={single.name}
                                                 className="w-full h-full object-cover"
+                                                style={{ objectPosition: single.imagePosition ?? "center 10%" }}
                                             />
                                         </div>
 
@@ -221,7 +222,7 @@ export default function PopUp({ isOpen, onClose, doctors }: PopUpProps) {
                                                         src={doctor.imageSrc}
                                                         alt={doctor.name}
                                                         className="w-full h-[220px] object-cover"
-                                                        style={{ objectPosition: doctor.imagePosition ?? "center 25%" }}
+                                                        style={{ objectPosition: doctor.imagePosition ?? "center 10%" }}
                                                     />
                                                 </div>
 

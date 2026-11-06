@@ -45,7 +45,8 @@ export default function Practitioners({ id, title, practitioners }: Practitioner
         <motion.img
           src={doctor.imageSrc}
           alt={doctor.name}
-          className="w-full h-[400px] md:h-[375px] object-cover object-center cursor-pointer"
+          className="w-full h-[400px] md:h-[375px] object-cover cursor-pointer"
+          style={{ objectPosition: doctor.imagePosition ?? "center 10%" }}
           onClick={() => setSelectedDoctor(doctor)}
           whileHover={{ scale: 1.06, z: 5 }}
           transition={{ duration: 0.3, ease: "easeInOut", type: "spring", stiffness: 160 }}

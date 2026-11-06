@@ -6,7 +6,8 @@ export default function Kine() {
             name: "Alexis De Wael",
             specialty: "KINÉSITHÉRAPEUTE",
             availability: "Disponible lundi, mardi, mercredi après-midi, jeudi, vendredi matin",
-            imageSrc: "/images/photos-kines/alexis-de-wael.jpeg",
+            imageSrc: "/images/photos-equipe/alexis-de-wael.jpg",
+            imagePosition: "48% 29%",
             progenda: "https://progenda.be/calendars/de-wael-alexis-kinesitherapeute-waterloo",
             sections: [
                 {
@@ -31,7 +32,7 @@ export default function Kine() {
             name: "François Dessart",
             specialty: "KINÉSITHÉRAPEUTE",
             availability: "Disponible lundi, mercredi, jeudi (8h–17h) – samedi (10h–14h)",
-            imageSrc: "/images/photos-kines/françois-dessart.JPG",
+            imageSrc: "/images/photos-equipe/francois-dessart.jpg",
             progenda: "https://progenda.be/calendars/dessart-francois-kinesitherapeute-ruisbroek",
             sections: [
                 {
@@ -57,7 +58,8 @@ export default function Kine() {
             name: "Vanina Ullens",
             specialty: "KINÉSITHÉRAPEUTE",
             availability: "Disponible mardi, mercredi, vendredi après-midi",
-            imageSrc: "/images/photos-kines/vanina-ullens.jpeg",
+            imageSrc: "/images/photos-equipe/vanina-ullens.jpg",
+            imagePosition: "49% 25%",
             progenda: "https://progenda.be/calendars/ullens-vanina-kinesitherapeute-ohain?locale=fr",
             sections: [
                 {
@@ -134,7 +136,7 @@ export default function Kine() {
     return (
         <Practitioners
             id="kinesitherapie-reathletisation"
-            title="Kinésithérapie & Réathlétisation"
+            title="Nos Kinésithérapeutes"
             practitioners={doctors}
         />
     );
