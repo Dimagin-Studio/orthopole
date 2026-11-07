@@ -4,6 +4,8 @@ import Fields from "../components/Specialites/Fields"
 import Rdv from "../components/Rdv/Rdv"
 import Faq from "../components/Faq/Faq"
 import Contact from "../components/Contact/Contact"
+import Galerie from "../components/Galerie/Galerie"
+import { galeries } from "@/data/galeries"
 import Footer from "../components/Footer/Footer"
 import FadeInSection from "../components/Animations/FadeInSection"
 import PageTransition from "../components/Animations/PageTransition"
@@ -28,6 +30,8 @@ export default function Specialites() {
             <FadeInSection><Faq /></FadeInSection>
 
             <FadeInSection><Contact /></FadeInSection>
+
+            <FadeInSection><Galerie photos={galeries.specialites} title="Nos espaces de soin" /></FadeInSection>
 
             <FadeInSection><Footer /></FadeInSection>
         </PageTransition>

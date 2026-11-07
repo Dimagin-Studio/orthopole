@@ -6,6 +6,8 @@ import Radiologues from "../components/Equipes/Radiologues"
 import Kine from "../components/Equipes/Kine"
 import Rdv from "../components/Rdv/Rdv"
 import Faq from "../components/Faq/Faq"
+import Galerie from "../components/Galerie/Galerie"
+import { galeries } from "@/data/galeries"
 import Footer from "../components/Footer/Footer"
 import FadeInSection from "../components/Animations/FadeInSection"
 import PageTransition from "../components/Animations/PageTransition"
@@ -34,6 +36,8 @@ export default function Equipes() {
             <FadeInSection><Rdv /></FadeInSection>
 
             <FadeInSection><Faq /></FadeInSection>
+
+            <FadeInSection><Galerie photos={galeries.equipes} title="Le cadre de vos consultations" /></FadeInSection>
 
             <FadeInSection><Footer /></FadeInSection>
         </PageTransition>

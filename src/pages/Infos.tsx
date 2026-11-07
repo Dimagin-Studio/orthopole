@@ -3,6 +3,8 @@ import Contact from "../components/Infos/Contact"
 import Faq from "../components/Faq/Faq"
 import Centre from "../components/Infos/Centre"
 import Accessibilite from "../components/Infos/Accessibilite"
+import Galerie from "../components/Galerie/Galerie"
+import { galeries } from "@/data/galeries"
 import Footer from "../components/Footer/Footer"
 import FadeInSection from "../components/Animations/FadeInSection"
 import PageTransition from "../components/Animations/PageTransition"
@@ -25,6 +27,8 @@ export default function Infos() {
             <FadeInSection><Centre /></FadeInSection>
 
             <FadeInSection><Accessibilite /></FadeInSection>
+
+            <FadeInSection><Galerie photos={galeries.infos} title="Votre arrivée au centre" /></FadeInSection>
 
             <FadeInSection><Footer /></FadeInSection>
         </PageTransition>

@@ -5,8 +5,8 @@ export default function Hero() {
             <div
                 className="absolute inset-0 bg-cover bg-right bg-no-repeat"
                 style={{
-                    backgroundImage: "url('/images/hero-spe.jpeg')",
-                    backgroundPosition: "center 37%"
+                    backgroundImage: "url('/images/centre/couverture-specialites.webp')",
+                    backgroundPosition: "center 55%"
                 }}
             ></div>
             {/* Overlay */}

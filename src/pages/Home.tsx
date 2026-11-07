@@ -4,9 +4,10 @@ import Avantages from '../components/Home/Avantages'
 import Services from '../components/Home/Services'
 import Reeduc from '../components/Home/Reeduc'
 import Equipe from '../components/Home/Equipe'
-import Photos from '../components/Home/Photos'
 // import Avis from '../components/Home/Avis' // Réactiver quand de vrais avis seront disponibles
 import Contact from '../components/Contact/Contact'
+import Galerie from '../components/Galerie/Galerie'
+import { galeries } from '@/data/galeries'
 import Footer from '../components/Footer/Footer'
 import FadeInSection from '../components/Animations/FadeInSection'
 import PageTransition from '../components/Animations/PageTransition'
@@ -36,6 +37,8 @@ export default function Home() {
                 {/* <FadeInSection><Avis /></FadeInSection> */}
 
                 <FadeInSection><Contact /></FadeInSection>
+
+                <FadeInSection><Galerie photos={galeries.accueil} /></FadeInSection>
             </main>
 
             <FadeInSection><Footer /></FadeInSection>

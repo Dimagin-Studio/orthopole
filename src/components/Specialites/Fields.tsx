@@ -19,7 +19,7 @@ const itemVariants: Variants = {
 const fields = [
     {
         id: "chirurgie-orthopedique",
-        backgroundImage: "url('/images/chirurgie.png')",
+        backgroundImage: "url('/images/centre/consultation.webp')",
         title: "Chirurgie orthopédique",
         teamLink: "/equipes#chirurgie-orthopedique",
         // Texte remplacé par les catégories cliquables (BodyParts), affichées dans le panneau
@@ -39,7 +39,7 @@ const fields = [
     },
     {
         id: "kinesitherapie",
-        backgroundImage: "url('/images/kine.png')",
+        backgroundImage: "url('/images/centre/plateau-kine.webp')",
         title: "Kinésithérapie",
         teamLink: "/equipes#kinesitherapie-reathletisation",
         content: (
@@ -59,8 +59,7 @@ const fields = [
     },
     {
         id: "reathletisation",
-        backgroundImage: "url('/images/reathletisation.jpeg')",
-        blur: true,
+        backgroundImage: "url('/images/centre/reathletisation.webp')",
         title: "Réathlétisation",
         teamLink: "/equipes#kinesitherapie-reathletisation",
         content: (
@@ -105,10 +104,10 @@ export default function Fields() {
                         variants={itemVariants}
                         className="relative w-full p-[20px] md:p-[40px] flex justify-center lg:justify-end overflow-hidden"
                     >
-                        {/* Image de fond — floutée uniquement si demandé (les autres assets ont déjà un flou cuit) */}
+                        {/* Image de fond */}
                         <div
                             aria-hidden="true"
-                            className={`absolute inset-0 bg-cover bg-center bg-no-repeat ${field.blur ? "blur-sm scale-110" : ""}`}
+                            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
                             style={{ backgroundImage: field.backgroundImage }}
                         />
                         <div className="relative w-full md:w-[608px] flex flex-col gap-[24px] px-[16px] md:px-[32px] py-[16px] md:pt-[48px] md:pb-[32px] bg-[#F9F9F9F2] dark:bg-[#111F30] font-[Outfit] leading-[1.4]">

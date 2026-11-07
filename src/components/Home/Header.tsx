@@ -5,20 +5,29 @@ import NavBar from "../NavBar/NavBar"
 export default function Header() {
     return (
         <header className="relative w-full h-screen text-[#FBF8F3] flex flex-col gap-[24px] md:gap-0 overflow-hidden">
-            <img
-                src="/images/hero-section.webp"
-                alt=""
-                fetchPriority="high"
-                decoding="async"
-                className="absolute inset-0 w-full h-full object-cover -z-10"
-            />
+            <picture>
+                <source media="(max-width: 767px)" srcSet="/images/centre/hero-accueil-mobile.webp" />
+                <img
+                    src="/images/centre/hero-accueil.webp"
+                    srcSet="/images/centre/hero-accueil-1280.webp 1280w, /images/centre/hero-accueil.webp 2048w"
+                    sizes="100vw"
+                    alt=""
+                    fetchPriority="high"
+                    decoding="async"
+                    className="absolute inset-0 w-full h-full object-cover -z-10"
+                />
+            </picture>
+            {/* Voiles sombres pour garder le texte et le menu lisibles sur la photo */}
+            <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#0C1A2E]/55 md:bg-[#0C1A2E]/35" />
+            <div aria-hidden="true" className="hidden md:block absolute inset-0 -z-10 bg-[radial-gradient(ellipse_50%_45%_at_50%_52%,rgba(12,26,46,0.55),transparent)]" />
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 h-[160px] -z-10 bg-linear-to-b from-[#0C1A2E]/60 to-transparent" />
 
             {/* Menu de navigation */}
             <NavBar />
 
             {/* Section centre */}
-            <section className="max-w-[781px] lg:max-w-[900px] px-[24px] md:px-[48px] pb-[48px] h-full flex flex-col gap-[24px] md:gap-[48px] justify-center text-center md:text-left">
-                <div className="flex flex-col gap-[24px] md:gap-[32px] place-items-center md:place-items-start">
+            <section className="w-full max-w-[1000px] mx-auto px-[24px] md:px-[48px] pb-[48px] h-full flex flex-col gap-[24px] md:gap-[48px] justify-center items-center text-center">
+                <div className="flex flex-col gap-[24px] md:gap-[32px] place-items-center">
                     <h1 className="text-[28px] md:text-[40px] lg:text-[44px] leading-[1.2] tracking-tight flex flex-col gap-[12px] md:gap-[16px] lg:whitespace-nowrap">
                         <span>Centre privé de chirurgie orthopédique</span>
                         <span>Imagerie médicale</span>
@@ -28,7 +37,7 @@ export default function Header() {
                     <p className="text-base md:text-lg leading-[1.4]">Prise en charge globale du diagnostic à la rééducation</p>
                 </div>
 
-                <div className="flex flex-col md:flex-row items-center gap-[24px] md:gap-[32px] font-medium leading-[23.48px]">
+                <div className="w-full md:w-auto flex flex-col md:flex-row items-center justify-center gap-[24px] md:gap-[32px] font-medium leading-[23.48px]">
                     <Link to="/rendez-vous" className="w-full md:w-fit">
                         <MotionButton as="div" className="bg-[#2C4A6E] hover:bg-[#1e344f] px-[16px] md:px-[20px] lg:px-[24px] py-[8px] md:py-[10px] text-center">
                             Prendre rendez-vous

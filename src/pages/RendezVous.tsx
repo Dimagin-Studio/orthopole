@@ -1,5 +1,7 @@
 import Header from "../components/Rendezvous/Header"
 import Calendrier from "../components/Infos/Calendrier"
+import Galerie from "../components/Galerie/Galerie"
+import { galeries } from "@/data/galeries"
 import Footer from "../components/Footer/Footer"
 import FadeInSection from "../components/Animations/FadeInSection"
 import PageTransition from "../components/Animations/PageTransition"
@@ -16,6 +18,8 @@ export default function RendezVous() {
             <Header />
 
             <FadeInSection><Calendrier /></FadeInSection>
+
+            <FadeInSection><Galerie photos={galeries.rendezVous} title="L'accueil du centre" /></FadeInSection>
 
             <FadeInSection><Footer /></FadeInSection>
         </PageTransition>

@@ -17,7 +17,7 @@ const itemVariants: Variants = {
 const services = [
     {
         to: "/specialites#chirurgie-orthopedique",
-        image: "url('/images/photos-figma/home-chirurgie.png')",
+        image: "url('/images/centre/consultation.webp')",
         title: "Chirurgie orthopédique",
     },
     {
@@ -27,12 +27,12 @@ const services = [
     },
     {
         to: "/specialites#kinesitherapie",
-        image: "url('/images/photos-figma/home-kine.png')",
+        image: "url('/images/centre/salle-de-soins.webp')",
         title: "Kinésithérapie",
     },
     {
         to: "/specialites#reathletisation",
-        image: "url('/images/photos-site-web/home-rehabilitation.png')",
+        image: "url('/images/centre/reathletisation-portrait.webp')",
         title: "Réathlétisation",
     },
 ];
