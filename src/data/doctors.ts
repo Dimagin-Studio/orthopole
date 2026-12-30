@@ -188,6 +188,7 @@ export const medecins: Doctor[] = [
           "Pathologies rachidiennes",
           "Traumatologie du sport",
           "Semelles & appareil orthopédique",
+          "Électromyographie (EMG) : examen de référence pour analyser le fonctionnement des nerfs et des muscles",
         ],
       },
     ],
